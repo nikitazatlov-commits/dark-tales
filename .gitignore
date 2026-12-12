@@ -1,0 +1,19 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+keystore/
+wallet-backups/
+
+# Runtime and editor files
+node_modules/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+.idea/
+.vscode/
