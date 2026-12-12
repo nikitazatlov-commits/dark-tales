@@ -7,7 +7,9 @@ on:
     paths:
       - .github/workflows/opensea-connection.yml
       - automation/check_opensea.py
+      - automation/inspect_account.py
       - tests/test_check_opensea.py
+      - tests/test_inspect_account.py
 
 permissions:
   contents: read
@@ -32,3 +34,7 @@ jobs:
         env:
           OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
         run: python3 automation/check_opensea.py
+      - name: Inspect the project's public OpenSea account
+        env:
+          OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
+        run: python3 -m automation.inspect_account
