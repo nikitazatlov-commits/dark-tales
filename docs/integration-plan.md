@@ -1,6 +1,6 @@
 # OpenSea integration plan
 
-This document describes intended work, not an already running service.
+The read-only connection probe and its manual/push-triggered workflow are implemented. The remaining items describe intended work, not an already running unattended service.
 
 ## Prepared
 
@@ -9,7 +9,11 @@ This document describes intended work, not an already running service.
 - Editable draft buyer terms.
 - Public project documentation for an API access application.
 
-## Initial API integration
+## Implemented connection probe
+
+The `automation/check_opensea.py` probe validates a public data response and suppresses credentials, response bodies and raw exception messages in reports. Tests run without real credentials. Store the API key in GitHub Actions Secrets; live access is confirmed only by a successful workflow run. See [the setup guide](connect-opensea-ru.md).
+
+## Remaining API integration
 
 1. Establish supported and authorized OpenSea API access.
 2. Verify authentication, account identity and permitted capabilities.
