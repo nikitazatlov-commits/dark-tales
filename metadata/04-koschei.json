@@ -1,0 +1,24 @@
+{
+  "name": "Koschei: The Last Needle",
+  "description": "An eternity hangs on a single needle.\n\nHe has outlived kings, wars and everyone who swore to destroy him. The gold has dulled. Roots have entwined the throne. Even the ravens seem tired of counting the winters.\n\nAn open chest stands before Koschei. Inside, a cracked egg glows beside a fine needle. His entire eternity fits inside something that could be broken between two fingers.\n\nA cold gaze, decaying splendour and the warm light of the hiding place hold power against fragility. For one suspended moment, immortality looks fatally vulnerable.",
+  "image": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/04-koschei.png",
+  "external_url": "https://github.com/nikitazatlov-commits/dark-tales",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Dark Tales"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Koschei"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ]
+}

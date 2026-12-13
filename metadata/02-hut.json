@@ -1,0 +1,24 @@
+{
+  "name": "The Hut: The Forest Is Watching",
+  "description": "The forest already knows you are here.\n\nThe path leads to a door that was not here yesterday. A hut stands above the marsh on enormous bird legs. A red window glows, and a figure waits in the doorway, visible only when you look long enough.\n\nThe birches close behind you. The bones at the threshold lie too neatly. The house seems to have decided whether to let you in. Whether it will let you leave is another question.\n\nDamp timber, dim firelight and dense forest darkness turn a familiar fairy-tale image into a quiet encounter with something ancient. Even the walls know how to wait.",
+  "image": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/02-hut.png",
+  "external_url": "https://github.com/nikitazatlov-commits/dark-tales",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Dark Tales"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Living hut"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ]
+}

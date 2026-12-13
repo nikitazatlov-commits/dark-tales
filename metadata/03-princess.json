@@ -1,0 +1,24 @@
+{
+  "name": "The Princess: Curse of the Black Water",
+  "description": "The curse has two faces.\n\nAbove the surface: the princess’s pale face, tarnished ornaments and motionless gaze. Below: an enormous crowned frog. Two forms meet where the moonlight no longer reaches the bottom.\n\nAn arrow rests among the water lilies. Once, it promised rescue. Now the water keeps both the promise and the one who made it.\n\nPearl-white skin, a heavy kokoshnik and black depths become a story of a transformation still unfinished. The longer you look, the harder it is to tell which of the two is waiting to be freed.",
+  "image": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/03-princess.png",
+  "external_url": "https://github.com/nikitazatlov-commits/dark-tales",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Dark Tales"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Cursed princess"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ]
+}

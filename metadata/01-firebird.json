@@ -1,0 +1,24 @@
+{
+  "name": "Firebird: Garden of Ash",
+  "description": "In this garden, fire has learned to wait.\n\nWhen the orchard burned, the Firebird stayed. It perches among charred branches, its feathers glowing as though the fire is still searching for a way out.\n\nDark apples shimmer in the moonlight. Ash falls like the first snow. They say a single fruit will grant a wish, though no one remembers what those who came before asked for.\n\nA work about beauty you are afraid to touch. Ember gold, black feathers and tangled branches form a guardian whose stillness is more unsettling than flight.",
+  "image": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/01-firebird.png",
+  "external_url": "https://github.com/nikitazatlov-commits/dark-tales",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Dark Tales"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Firebird"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ]
+}

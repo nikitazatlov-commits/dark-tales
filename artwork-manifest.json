@@ -1,0 +1,58 @@
+{
+  "collection": "Dark Tales",
+  "image_commit": "0e8940571599f319ea1fe2d23ba118ff44964020",
+  "artworks": [
+    {
+      "key": "01-firebird",
+      "title_en": "Firebird: Garden of Ash",
+      "title_ru": "Жар-птица: Пепельный сад",
+      "image": "assets/01-firebird.png",
+      "image_url": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/01-firebird.png",
+      "metadata": "metadata/01-firebird.json",
+      "image_sha256": "ad95ba3c09a68118fcf421ad59a9ba32e6ae8328bb9409489267f578964238da",
+      "bytes": 3557708,
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "02-hut",
+      "title_en": "The Hut: The Forest Is Watching",
+      "title_ru": "Избушка: Лес смотрит на тебя",
+      "image": "assets/02-hut.png",
+      "image_url": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/02-hut.png",
+      "metadata": "metadata/02-hut.json",
+      "image_sha256": "8137d88c3d1ff685f7c1bdea7583f8acfb48455666452fe0cabf4c5f6b73c11c",
+      "bytes": 3587140,
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "03-princess",
+      "title_en": "The Princess: Curse of the Black Water",
+      "title_ru": "Царевна: Проклятие чёрной воды",
+      "image": "assets/03-princess.png",
+      "image_url": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/03-princess.png",
+      "metadata": "metadata/03-princess.json",
+      "image_sha256": "d21c0c7fe20c94bb48b35656d6b3af298f29ba0287633e3a8d841fdc38bc661c",
+      "bytes": 3213320,
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "04-koschei",
+      "title_en": "Koschei: The Last Needle",
+      "title_ru": "Кощей: Последняя игла",
+      "image": "assets/04-koschei.png",
+      "image_url": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/0e8940571599f319ea1fe2d23ba118ff44964020/assets/04-koschei.png",
+      "metadata": "metadata/04-koschei.json",
+      "image_sha256": "d21a1a2c706ac3506e17eb3e3a75e47d08dfaf7c3e60fb36e569f8e8ec6c26ce",
+      "bytes": 3422397,
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254
+    }
+  ]
+}
