@@ -1,3 +1,5 @@
+![Dark Tales collection banner](branding/collection-banner.png)
+
 # Dark Tales / Тёмные сказки
 
 **These tales remember you.**
@@ -40,6 +42,7 @@ Initial integration is intended for data access and monitoring. Any subsequent w
 
 - [OpenSea profile](https://opensea.io/Nikita1Cartmann2/holdings)
 - [Artwork files and metadata](docs/artworks.md)
+- [Оформление OpenSea: готовые поля и файлы](docs/opensea-setup-ru.md)
 - [Collection description — English](docs/collection-en.md)
 - [Описание коллекции — русский](docs/collection-ru.md)
 - [Integration plan](docs/integration-plan.md)

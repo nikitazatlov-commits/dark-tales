@@ -16,3 +16,21 @@ Image URLs in the JSON files identify the exact image commit. Metadata can likew
 ## Publication status
 
 The files are prepared for publication workflows. Their presence in this repository does not mint an NFT or place a sale order. Buyer terms, network, contract, token identifiers, quantities and pricing must match the eventual offer.
+
+## Preview gallery
+
+### Firebird: Garden of Ash
+
+![Firebird: Garden of Ash](../assets/01-firebird.png)
+
+### The Hut: The Forest Is Watching
+
+![The Hut: The Forest Is Watching](../assets/02-hut.png)
+
+### The Princess: Curse of the Black Water
+
+![The Princess: Curse of the Black Water](../assets/03-princess.png)
+
+### Koschei: The Last Needle
+
+![Koschei: The Last Needle](../assets/04-koschei.png)

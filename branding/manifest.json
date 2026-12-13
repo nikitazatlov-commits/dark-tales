@@ -1,0 +1,21 @@
+{
+  "collection": "Dark Tales",
+  "files": [
+    {
+      "file": "branding/collection-logo.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1985384,
+      "sha256": "4c34d1a893aa5605e47e2f5041e44edbf1e33153cd74d7bbde3d0cc3de35d404"
+    },
+    {
+      "file": "branding/collection-banner.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGB",
+      "bytes": 3244679,
+      "sha256": "a2451deeae7484995bce09a8780ab1df96f2c7f8b1d03c377d8e372e4d4e5917"
+    }
+  ]
+}
