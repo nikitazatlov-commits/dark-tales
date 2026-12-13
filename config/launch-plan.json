@@ -1,0 +1,20 @@
+{
+  "mode": "prepare_only",
+  "broadcastAllowed": false,
+  "saleOrdersAllowed": false,
+  "network": "polygon",
+  "chainId": 137,
+  "maxSupply": 4,
+  "mintedOnDeployment": 1,
+  "initialOwner": "0x0531a9e470828301bf8547b8c4ad0821d6ed7b65",
+  "collectionURI": "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/52360851931bff12d600e745c7547a305d78c0cb/metadata/collection.json",
+  "artworkURIs": [
+    "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/fff6bd8b1caf9249172849f4a6e0017f70836844/metadata/01-firebird.json",
+    "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/fff6bd8b1caf9249172849f4a6e0017f70836844/metadata/02-hut.json",
+    "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/fff6bd8b1caf9249172849f4a6e0017f70836844/metadata/03-princess.json",
+    "https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/fff6bd8b1caf9249172849f4a6e0017f70836844/metadata/04-koschei.json"
+  ],
+  "proposedNetworkFeeBudgetUSDT": "5",
+  "salePricesConfigured": false,
+  "royaltiesConfigured": false
+}

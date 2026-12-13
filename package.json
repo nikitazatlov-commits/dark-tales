@@ -1,0 +1,21 @@
+{
+  "name": "dark-tales-nft-preparation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "test": "node --test tests/contract.test.mjs tests/launch-plan.test.mjs",
+    "preflight": "node scripts/preflight.mjs"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.17.0",
+    "solc": "0.8.30"
+  },
+  "devDependencies": {
+    "@foundry-rs/anvil": "1.7.1"
+  },
+  "overrides": { "ws": "8.23.2", "tmp": "0.2.7" }
+}

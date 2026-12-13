@@ -21,7 +21,7 @@ Four artworks describe the series; this number is not a statement of token suppl
 
 ## Project status
 
-The four original image files are published in `assets/`, with prepared JSON metadata in `metadata/` and checksums in `artwork-manifest.json`. This repository documents the collection and includes a read-only OpenSea API connection check with credential-handling tests. The first public-data access check succeeded with HTTP 200; see the [verified run](https://github.com/nikitazatlov-commits/dark-tales/actions/runs/49030344782). Wallet authorization is not configured. Contract deployment, NFT minting and automated listing management are not implemented here.
+The four original image files are published in `assets/`, with prepared JSON metadata in `metadata/` and checksums in `artwork-manifest.json`. This repository documents the collection and includes a read-only OpenSea API connection check with credential-handling tests. The first public-data access check succeeded with HTTP 200; see the [verified run](https://github.com/nikitazatlov-commits/dark-tales/actions/runs/49030344782). Wallet authorization is not configured. A prepare-only ERC-721 contract and unsigned deployment preflight are now included. No live contract has been deployed; signing and automated sale orders are not configured.
 
 ## Connection check
 
@@ -43,6 +43,7 @@ Initial integration is intended for data access and monitoring. Any subsequent w
 - [OpenSea profile](https://opensea.io/Nikita1Cartmann2/holdings)
 - [Artwork files and metadata](docs/artworks.md)
 - [Оформление OpenSea: готовые поля и файлы](docs/opensea-setup-ru.md)
+- [Подготовка первого NFT: контракт, тесты и оценка газа](docs/nft-preparation-ru.md)
 - [Collection description — English](docs/collection-en.md)
 - [Описание коллекции — русский](docs/collection-ru.md)
 - [Integration plan](docs/integration-plan.md)

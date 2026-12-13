@@ -1,0 +1,65 @@
+name: Prepare Dark Tales first NFT
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/nft-preparation.yml
+      - contracts/**
+      - scripts/**
+      - config/launch-plan.json
+      - package.json
+      - package-lock.json
+      - automation/rpc_read.py
+      - automation/pol_price.py
+      - automation/metadata_read.py
+      - tests/contract.test.mjs
+      - tests/launch-plan.test.mjs
+      - tests/test_rpc_read.py
+      - metadata/collection.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dark-tales-preparation-main
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.repository == 'nikitazatlov-commits/dark-tales' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the trusted repository commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install pinned dependencies without lifecycle scripts
+        run: npm ci --include=dev --ignore-scripts --no-audit --no-fund
+      - name: Check dependency advisories
+        run: npm audit --audit-level=high
+      - name: Test contract behavior and preparation restrictions locally
+        run: npm test
+      - name: Test data probes and RPC write rejection
+        run: python3 -m unittest discover -s tests -v
+      - name: Compile the preparation artifact
+        run: npm run compile
+      - name: Simulate the first deployment and estimate the fee
+        run: npm run preflight
+      - name: Save unsigned preparation files
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: dark-tales-prepared-${{ github.run_id }}
+          path: |
+            reports/*.json
+            build/DarkTales.json
+          if-no-files-found: warn
+          retention-days: 7

@@ -21,6 +21,10 @@ The `automation/check_opensea.py` probe validates a public data response and sup
 4. Monitor listings and sales with rate-limit handling and duplicate-event protection.
 5. Record observed events with source references and timestamps.
 
+## Implemented unsigned NFT preparation
+
+The repository now includes a capped ERC-721 contract, local Anvil tests, pinned metadata validation and a read-only Polygon deployment-fee simulation. Deployment would mint only the first artwork; no transactions are signed or broadcast by the preparation workflow. See [the preparation guide](nft-preparation-ru.md).
+
 ## Requirements before wallet operations
 
 - Select the network, working wallet, contract and signing method.
