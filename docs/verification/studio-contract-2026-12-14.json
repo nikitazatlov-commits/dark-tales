@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-13T22:45:07.067299+00:00",
+  "checked_at_moscow": "2026-12-14T01:45:07.067657+03:00",
+  "source_rpc": "https://polygon-bor-rpc.publicnode.com",
+  "chain_id": 137,
+  "block_number": 98997593,
+  "block_age_seconds_at_read": 0.07,
+  "contract_address": "0x0c056822417c0967724397908210f6b7983a3001",
+  "contract_code_present": true,
+  "contract_owner": "0x0531a9e470828301bf8547b8c4ad0821d6ed7b65",
+  "supports_ERC1155": true,
+  "supports_ERC721": false,
+  "checked_holder": "0x0531a9e470828301bf8547b8c4ad0821d6ed7b65",
+  "tokens": [
+    {
+      "token_id": 1,
+      "holder_balance": 1,
+      "total_supply": 1,
+      "balance_error": null,
+      "total_supply_error": null
+    },
+    {
+      "token_id": 2,
+      "holder_balance": 1,
+      "total_supply": 1,
+      "balance_error": null,
+      "total_supply_error": null
+    },
+    {
+      "token_id": 3,
+      "holder_balance": 1,
+      "total_supply": 1,
+      "balance_error": null,
+      "total_supply_error": null
+    },
+    {
+      "token_id": 4,
+      "holder_balance": 1,
+      "total_supply": 1,
+      "balance_error": null,
+      "total_supply_error": null
+    }
+  ],
+  "scope": "Only token IDs 1, 2, 3 and 4 were checked. This is not a global maximum-supply assertion.",
+  "token_name_image_and_URI_mapping_verified": false,
+  "listings_and_sales_checked": false,
+  "onchain_write_performed_by_this_check": false
+}
