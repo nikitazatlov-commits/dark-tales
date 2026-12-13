@@ -20,8 +20,10 @@ async function fixture(t) {
       server.close(() => selected === 50002 ? reject(new Error('Reserved port selected; retry the test.')) : resolve(selected));
     });
   });
-  const binary = path.join(root, 'node_modules/.bin/anvil');
-  const chain = spawn(binary, ['--host', '127.0.0.1', '--port', String(port), '--chain-id', '1337', '--accounts', '3', '--silent'], { stdio: 'ignore' });
+  // npm versions differ in linking the wrapper and its optional platform binary.
+  // Invoke the pinned wrapper directly instead of relying on the .bin symlink.
+  const wrapper = path.join(root, 'node_modules/@foundry-rs/anvil/bin.mjs');
+  const chain = spawn(process.execPath, [wrapper, '--host', '127.0.0.1', '--port', String(port), '--chain-id', '1337', '--accounts', '3', '--silent'], { stdio: 'ignore' });
   let spawnError;
   chain.once('error', error => { spawnError = error; });
   const provider = new JsonRpcProvider(`http://127.0.0.1:${port}`, 1337, { staticNetwork: true });
