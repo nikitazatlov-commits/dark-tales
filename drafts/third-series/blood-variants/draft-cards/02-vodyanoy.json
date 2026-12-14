@@ -1,0 +1,38 @@
+{
+  "status": "draft_not_minted",
+  "name": "Vodyanoy: Master of the Black Pool — Blood Horror Variant",
+  "name_ru": "Водяной: Хозяин чёрного омута — кровавый хоррор-вариант",
+  "description": "Crimson plumes spread slowly through black water. Vodyanoy grips a broken bell as blood slips between his long fingers. His golden eyes remain still above rows of sharp fish-like teeth. The drowned bell tower is silent: even its ringing can never leave this pool.",
+  "description_ru": "Алые струи медленно расходятся в чёрной воде. Водяной сжимает расколотый колокол, и между его пальцами скользит кровавый свет. Золотые глаза неподвижны, пасть полна острых рыбьих зубов. Затонувшая колокольня молчит: в этом омуте даже звон остаётся навсегда.",
+  "image_file": "../images/02-vodyanoy.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Vodyanoy"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    },
+    {
+      "trait_type": "Artwork variant",
+      "value": "Blood horror"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Artwork revision only; not a new token or an approved edition. Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata.",
+  "variant": "blood_horror_artwork_revision",
+  "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/02-vodyanoy.png",
+  "source_revision": "67dd12639a8afdbda77346c1c485f3c2bdb42c68",
+  "source_image_sha256": "f34470e78a123cec3544f5b9881a48269b73b39c64630ff6c4527d705d159eb9",
+  "content_note": "Fantasy horror imagery with visible blood.",
+  "royalties": null
+}

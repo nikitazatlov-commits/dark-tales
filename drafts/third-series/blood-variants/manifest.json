@@ -1,0 +1,58 @@
+{
+  "status": "alternate_artwork_variants_not_minted",
+  "prepared_date_moscow": "2026-12-14",
+  "variant": "blood_horror_artwork_revision",
+  "source_revision": "67dd12639a8afdbda77346c1c485f3c2bdb42c68",
+  "note_ru": "Четыре альтернативных изображения уже подготовленных персонажей. Это не четыре дополнительно выпущенных NFT. Базовые PNG сохранены. Номера файлов не являются token ID.",
+  "content_note": "Fantasy horror imagery with visible blood.",
+  "artworks": [
+    {
+      "file": "images/01-baba-yaga.png",
+      "name_ru": "Баба-яга: Костяной ветер — кровавый хоррор-вариант",
+      "name_en": "Baba Yaga: Bone Wind — Blood Horror Variant",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3673730,
+      "sha256": "337f94eaeb5051f5cb3a0ce2418b543ed3571f5b5a830f0abe89a58bb7af41dc",
+      "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/01-baba-yaga.png",
+      "source_image_sha256": "f03ca549fe3b2d001f64819658ab703ff3797e3514e3e995c3ba4eb09a6d9734"
+    },
+    {
+      "file": "images/02-vodyanoy.png",
+      "name_ru": "Водяной: Хозяин чёрного омута — кровавый хоррор-вариант",
+      "name_en": "Vodyanoy: Master of the Black Pool — Blood Horror Variant",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3081772,
+      "sha256": "c9eeedffe84dd7887658ce49086dc54383456d85f43c658e16971292c933bb4c",
+      "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/02-vodyanoy.png",
+      "source_image_sha256": "f34470e78a123cec3544f5b9881a48269b73b39c64630ff6c4527d705d159eb9"
+    },
+    {
+      "file": "images/03-likho.png",
+      "name_ru": "Лихо Одноглазое: Последний взгляд — кровавый хоррор-вариант",
+      "name_en": "Likho the One-Eyed: The Last Gaze — Blood Horror Variant",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3201467,
+      "sha256": "06c716622ac10ea211c6aa6c9d790833b4f95c2ccf7d01dbad3b459d5cb63c9b",
+      "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/03-likho.png",
+      "source_image_sha256": "e867c1a9023983b898a6b1c87623c332a2f3e6b2cc9e54b36d755bf1059a019d"
+    },
+    {
+      "file": "images/04-kot-bayun.png",
+      "name_ru": "Кот Баюн: Последняя колыбельная — кровавый хоррор-вариант",
+      "name_en": "Kot Bayun: The Last Lullaby — Blood Horror Variant",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3209137,
+      "sha256": "caa1e84f098ac41d90b3355a667f6c4a64bc1a473d6bc2ee3c8cead4efe71b3f",
+      "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/04-kot-bayun.png",
+      "source_image_sha256": "d34b577549ec4abc1b1f4d315a3cdc24ce488a5272ae1e7399d68b3d576f68e5"
+    }
+  ]
+}

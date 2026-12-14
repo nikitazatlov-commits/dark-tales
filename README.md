@@ -25,6 +25,8 @@ Four additional illustrations are prepared: **Leshy, Navi, Gorynych and Kikimora
 
 A further group — **Baba Yaga, Vodyanoy, Likho the One-Eyed and Kot Bayun** — has its own [gallery and working files](drafts/third-series/README.md) and [ZIP package](https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/main/packages/dark-tales-third-series-2026-12-14.zip).
 
+Alternate [blood horror versions](drafts/third-series/blood-variants/README.md) of that group are available separately, with revised descriptions and a first animation plan. The base images remain available; the variants do not represent additional minted tokens.
+
 These are artwork preparations for a possible next series. Collection selection, edition size, prices and royalties remain to be decided; publishing repository files does not mint tokens or create sale orders.
 
 ## Project status

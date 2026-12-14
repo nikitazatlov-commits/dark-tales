@@ -1,0 +1,38 @@
+{
+  "status": "draft_not_minted",
+  "name": "Kot Bayun: The Last Lullaby — Blood Horror Variant",
+  "name_ru": "Кот Баюн: Последняя колыбельная — кровавый хоррор-вариант",
+  "description": "Bayun grips the iron pillar as blood runs through its ancient ornament. Golden eyes watch from the dark, and heavy drops tremble beneath the open jaws. Mist carries his soundless song through the forest. This lullaby ends before the dawn.",
+  "description_ru": "Баюн вцепился в железный столб, и кровь стекает между древними узорами. Золотые глаза следят из тьмы, под оскаленной пастью дрожат тяжёлые капли. Туман несёт его беззвучную песню сквозь лес. Эта колыбельная заканчивается раньше, чем рассвет.",
+  "image_file": "../images/04-kot-bayun.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Kot Bayun"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    },
+    {
+      "trait_type": "Artwork variant",
+      "value": "Blood horror"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Artwork revision only; not a new token or an approved edition. Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata.",
+  "variant": "blood_horror_artwork_revision",
+  "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/04-kot-bayun.png",
+  "source_revision": "67dd12639a8afdbda77346c1c485f3c2bdb42c68",
+  "source_image_sha256": "d34b577549ec4abc1b1f4d315a3cdc24ce488a5272ae1e7399d68b3d576f68e5",
+  "content_note": "Fantasy horror imagery with visible blood.",
+  "royalties": null
+}

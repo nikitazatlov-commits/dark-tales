@@ -1,0 +1,38 @@
+{
+  "status": "draft_not_minted",
+  "name": "Likho the One-Eyed: The Last Gaze — Blood Horror Variant",
+  "name_ru": "Лихо Одноглазое: Последний взгляд — кровавый хоррор-вариант",
+  "description": "A crimson tear runs from Likho’s single eye. Its towering silhouette rises above the empty houses, and long fingers leave wet trails on a carved doorway. Blood cuts across the decaying linen. The village holds its breath; nothing here wants to meet that gaze.",
+  "description_ru": "Из единственного глаза Лиха течёт алая слеза. Его силуэт поднимается над пустыми домами, а длинные пальцы оставляют мокрые следы на резном косяке. Кровавые полосы прорезают истлевшее полотно. Деревня затаила дыхание — здесь никто не хочет встретиться с этим взглядом.",
+  "image_file": "../images/03-likho.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Likho"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    },
+    {
+      "trait_type": "Artwork variant",
+      "value": "Blood horror"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Artwork revision only; not a new token or an approved edition. Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata.",
+  "variant": "blood_horror_artwork_revision",
+  "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/03-likho.png",
+  "source_revision": "67dd12639a8afdbda77346c1c485f3c2bdb42c68",
+  "source_image_sha256": "e867c1a9023983b898a6b1c87623c332a2f3e6b2cc9e54b36d755bf1059a019d",
+  "content_note": "Fantasy horror imagery with visible blood.",
+  "royalties": null
+}

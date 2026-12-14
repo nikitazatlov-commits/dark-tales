@@ -1,0 +1,38 @@
+{
+  "status": "draft_not_minted",
+  "name": "Baba Yaga: Bone Wind — Blood Horror Variant",
+  "name_ru": "Баба-яга: Костяной ветер — кровавый хоррор-вариант",
+  "description": "A bloodstained mortar races above the dead forest. Crimson runs down the pestle as Baba Yaga reveals a thicket of needle-like teeth. Moonlight catches her bone beads and torn ribbons. Her broom erases the road behind her, taking the way home with it.",
+  "description_ru": "Над мёртвым лесом несётся окровавленная ступа. На песте блестят алые потёки, а улыбка Бабы-яги раскрывает частокол тонких зубов. Лунный свет выхватывает костяные бусы и разорванные ленты. Метла стирает дорогу за её спиной — вместе с надеждой найти обратный путь.",
+  "image_file": "../images/01-baba-yaga.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Baba Yaga"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    },
+    {
+      "trait_type": "Artwork variant",
+      "value": "Blood horror"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Artwork revision only; not a new token or an approved edition. Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata.",
+  "variant": "blood_horror_artwork_revision",
+  "variant_of": "https://github.com/nikitazatlov-commits/dark-tales/blob/main/drafts/third-series/images/01-baba-yaga.png",
+  "source_revision": "67dd12639a8afdbda77346c1c485f3c2bdb42c68",
+  "source_image_sha256": "f03ca549fe3b2d001f64819658ab703ff3797e3514e3e995c3ba4eb09a6d9734",
+  "content_note": "Fantasy horror imagery with visible blood.",
+  "royalties": null
+}
