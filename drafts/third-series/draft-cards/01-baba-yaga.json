@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Baba Yaga: Bone Wind",
+  "name_ru": "Баба-яга: Костяной ветер",
+  "description": "A wooden mortar bound in black iron flies above a dead forest. Red ribbons tear in the wind, and silver hair catches the moonlight. Baba Yaga grips her pestle and looks toward the last warmth of a human trail. Each sweep of her broom erases the road behind her.",
+  "description_ru": "Над мёртвым лесом летит ступа, скреплённая чёрным железом. Красные ленты рвутся на ветру, а седые волосы цепляются за лунный свет. Баба-яга держит пест и смотрит туда, где ещё тлеет человеческий след. Каждый взмах метлы стирает дорогу за её спиной.",
+  "image_file": "../images/01-baba-yaga.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Baba Yaga"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}

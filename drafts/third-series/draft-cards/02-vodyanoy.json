@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Vodyanoy: Master of the Black Pool",
+  "name_ru": "Водяной: Хозяин чёрного омута",
+  "description": "A drowned bell tower stands beneath the surface of a black pool. Vodyanoy holds its broken bell while river weed drifts between his long fingers. Moonlight barely reaches his golden eyes. Every sound remains beneath the water here, and the depths remember everything once entrusted to them.",
+  "description_ru": "Под гладью чёрного омута стоит затонувшая колокольня. Водяной держит её расколотый колокол, и водоросли медленно проходят между длинными пальцами. Лунный свет едва достигает золотых глаз. Здесь каждый звук остаётся под водой, а глубина помнит всё, что ей однажды доверили.",
+  "image_file": "../images/02-vodyanoy.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Vodyanoy"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}

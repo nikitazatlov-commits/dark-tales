@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Likho the One-Eyed: The Last Gaze",
+  "name_ru": "Лихо Одноглазое: Последний взгляд",
+  "description": "Likho rises above the rooftops of an empty village. One amber eye catches the light through the storm, and long fingers curl around a carved doorway. An old red pattern is still visible on the weathered linen. In this silence, every footstep carries too far, and a single gaze feels like the last.",
+  "description_ru": "Лихо поднимается над крышами пустой деревни. Один янтарный глаз ловит свет сквозь тучи, длинные пальцы обхватывают дверной косяк. На истлевшем полотне ещё различим старый красный узор. В этой тишине каждый шаг слышен слишком отчётливо, а единственный взгляд кажется последним.",
+  "image_file": "../images/03-likho.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Likho"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}

@@ -23,6 +23,8 @@ Four artworks describe the series; this number is not a statement of token suppl
 
 Four additional illustrations are prepared: **Leshy, Navi, Gorynych and Kikimora**. The [gallery and working files](drafts/next-series/README.md) include original PNGs, Russian and English descriptions, and draft item cards. A [downloadable ZIP package](https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/main/packages/dark-tales-next-series-2026-12-14.zip) is also available.
 
+A further group — **Baba Yaga, Vodyanoy, Likho the One-Eyed and Kot Bayun** — has its own [gallery and working files](drafts/third-series/README.md) and [ZIP package](https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/main/packages/dark-tales-third-series-2026-12-14.zip).
+
 These are artwork preparations for a possible next series. Collection selection, edition size, prices and royalties remain to be decided; publishing repository files does not mint tokens or create sale orders.
 
 ## Project status

@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Kot Bayun: The Last Lullaby",
+  "name_ru": "Кот Баюн: Последняя колыбельная",
+  "description": "A cat as vast as a night shadow crouches on an iron pillar. Golden eyes follow the path while curved claws trace the ancient ornament. Its song travels through the forest in rings of mist. Linger for one more verse, and time begins to lose count.",
+  "description_ru": "На железном столбе сидит кот величиной с ночную тень. Золотые глаза следят за тропой, а когти медленно царапают древний орнамент. Его песня расходится по лесу кругами тумана. Стоит задержаться на один куплет — и время начинает терять счёт.",
+  "image_file": "../images/04-kot-bayun.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Kot Bayun"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}
