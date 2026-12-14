@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Navi: The Road That Leads Back",
+  "name_ru": "Нави: Дорога, ведущая обратно",
+  "description": "The village extinguished its lights years ago. At night, its road fills again with silent figures beneath weathered shrouds. The Navi move through moonlit mist while a fallen lantern lights the water at their feet. Every turn leads back to the same gate. Someone in the procession is already waiting for you.",
+  "description_ru": "Деревня погасила огни много лет назад. По ночам её дорога снова наполняется тихими фигурами под истлевшими покровами. Нави идут сквозь лунный туман, а упавший фонарь освещает воду под их ногами. Каждый поворот возвращает к тем же воротам. Кто-то в этой процессии уже ждёт тебя.",
+  "image_file": "../images/02-navi.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Navi"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}

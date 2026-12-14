@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Leshy: The Forest Remembers Your Name",
+  "name_ru": "Леший: Лес помнит твоё имя",
+  "description": "In this forest, the trees remember everyone who leaves the path. Leshy steps out of the mist, and the road beneath him becomes a tangle of roots. Embers glow inside the folds of black bark; branches rise into an ancient crown. His gaze finds the traveller before the traveller can remember their own name.",
+  "description_ru": "В этом лесу деревья помнят каждого, кто свернул с дороги. Леший выходит из тумана, и тропа под его ногами превращается в корни. В складках чёрной коры тлеют угли; ветви над головой складываются в древнюю корону. Его взгляд встречает путника раньше, чем тот успевает вспомнить своё имя.",
+  "image_file": "../images/01-leshy.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Leshy"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}

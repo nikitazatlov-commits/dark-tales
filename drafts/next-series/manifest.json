@@ -1,0 +1,48 @@
+{
+  "status": "new_artwork_drafts_not_minted",
+  "prepared_date_moscow": "2026-12-14",
+  "series_title": "Dark Tales — next-series artwork drafts",
+  "note_ru": "Новые изображения следующей серии. Номера файлов не являются token ID. Место выпуска, тираж, цены и роялти ещё не выбраны. Текущая первая серия содержит другие четыре работы.",
+  "artworks": [
+    {
+      "file": "images/01-leshy.png",
+      "name_ru": "Леший: Лес помнит твоё имя",
+      "name_en": "Leshy: The Forest Remembers Your Name",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3735916,
+      "sha256": "d3fb0dd2d7733e89bf977ecabb647f35c7063c79f0e57047ba9719defbfd3bbf"
+    },
+    {
+      "file": "images/02-navi.png",
+      "name_ru": "Нави: Дорога, ведущая обратно",
+      "name_en": "Navi: The Road That Leads Back",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3630096,
+      "sha256": "5530883a7487691a6883de89ccbdffa39ec9bff0cf1adf0cded4f9e954a81ad7"
+    },
+    {
+      "file": "images/03-gorynych.png",
+      "name_ru": "Горыныч: Три голоса пепла",
+      "name_en": "Gorynych: Three Voices of Ash",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3514299,
+      "sha256": "387dc76b74d179bf25bb6816139648c87e6818e9f0785011b3af7e0c67ecf526"
+    },
+    {
+      "file": "images/04-kikimora.png",
+      "name_ru": "Кикимора: Ткачиха после полуночи",
+      "name_en": "Kikimora: The Weaver After Midnight",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 3399163,
+      "sha256": "40bcb51c878ca8bdc81b038994487f1e9d7d771a0303f2992bac0cb5ed8c28b8"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Kikimora: The Weaver After Midnight",
+  "name_ru": "Кикимора: Ткачиха после полуночи",
+  "description": "After midnight, the empty house begins to breathe. An old loom stirs in the corner as long fingers draw fresh black threads into the cloth. Kikimora lifts the one eye visible beneath her hood. The woven patterns resemble familiar paths. One ends at your own doorstep.",
+  "description_ru": "После полуночи пустая изба начинает дышать. В углу движется старый ткацкий станок, и длинные пальцы затягивают в полотно новые чёрные нити. Кикимора поднимает единственный видимый глаз. Узоры на ткани напоминают знакомые тропинки. Одна из них обрывается прямо у твоего порога.",
+  "image_file": "../images/04-kikimora.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Kikimora"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}

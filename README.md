@@ -19,6 +19,12 @@ The Firebird guards a garden of ash. A living hut chooses who may enter. Black w
 
 Four artworks describe the series; this number is not a statement of token supply or edition size.
 
+## Next-series artwork drafts
+
+Four additional illustrations are prepared: **Leshy, Navi, Gorynych and Kikimora**. The [gallery and working files](drafts/next-series/README.md) include original PNGs, Russian and English descriptions, and draft item cards. A [downloadable ZIP package](https://raw.githubusercontent.com/nikitazatlov-commits/dark-tales/main/packages/dark-tales-next-series-2026-12-14.zip) is also available.
+
+These are artwork preparations for a possible next series. Collection selection, edition size, prices and royalties remain to be decided; publishing repository files does not mint tokens or create sale orders.
+
 ## Project status
 
 The four original image files are published in `assets/`, with prepared JSON metadata in `metadata/` and checksums in `artwork-manifest.json`. This repository documents the collection and includes a read-only OpenSea API connection check with credential-handling tests. The first public-data access check succeeded with HTTP 200; see the [verified run](https://github.com/nikitazatlov-commits/dark-tales/actions/runs/49030344782).

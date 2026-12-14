@@ -1,0 +1,28 @@
+{
+  "status": "draft_not_minted",
+  "name": "Gorynych: Three Voices of Ash",
+  "name_ru": "Горыныч: Три голоса пепла",
+  "description": "Three heads watch over the ruins above a dead forest. One listens to the wind, another counts the extinguished lights, and the third remembers the names of those who built the tower. Ancient heat still smoulders beneath the black scales. When Gorynych speaks, the ash will answer in three voices.",
+  "description_ru": "Три головы сторожат развалины над мёртвым лесом. Одна слушает ветер, другая считает погасшие огни, третья помнит имена тех, кто построил башню. Под чёрной чешуёй продолжает тлеть древний жар. Когда Горыныч заговорит, пепел ответит ему тремя голосами.",
+  "image_file": "../images/03-gorynych.png",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Zmey Gorynych"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Slavic folk horror"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital illustration"
+    }
+  ],
+  "target_collection": null,
+  "contract_address": null,
+  "token_id": null,
+  "edition_size": null,
+  "sale_price": null,
+  "note": "Local preparation card, not final on-chain metadata. Set a verified public image URI before use as token metadata."
+}
